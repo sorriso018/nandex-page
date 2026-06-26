@@ -1,158 +1,608 @@
+/*
+================================================================
+PROJETO : NANDEX INFORMÁTICA
+ARQUIVO : style.css
+AUTOR   : ChatGPT + Paulo
+VERSÃO  : 1.0
+DATA    : Junho/2026
+
+DESCRIÇÃO:
+Folha principal de estilos do site Nandex Informática.
+Contém:
+- Reset
+- Variáveis globais
+- Tipografia
+- Header
+- Hero
+- Serviços
+- Empresas
+- Portfólio
+- Contato
+- Footer
+================================================================
+*/
+
+
+/*
+================================================================
+IMPORTAÇÃO DE FONTES
+================================================================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+
+
+/*
+================================================================
+VARIÁVEIS GLOBAIS
+================================================================
+*/
+
+:root{
+
+    /* Cores principais */
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    /* Tons escuros */
+    --dark: #081321;
+    --dark-secondary: #0f172a;
+
+    /* Tons claros */
+    --light: #ffffff;
+    --gray: #f5f7fb;
+    --gray-dark: #64748b;
+
+    /* WhatsApp */
+    --whatsapp: #25D366;
+
+    /* Sombras */
+    --shadow-small: 0 5px 15px rgba(0,0,0,.10);
+    --shadow-medium: 0 10px 30px rgba(0,0,0,.15);
+    --shadow-large: 0 20px 50px rgba(0,0,0,.20);
+
+    /* Bordas */
+    --radius-small: 10px;
+    --radius-medium: 20px;
+    --radius-large: 40px;
+
+    /* Transições */
+    --transition: .3s ease;
+
+}
+
+
+
+/*
+================================================================
+RESET
+================================================================
+*/
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
+
+
+/*
+================================================================
+CONFIGURAÇÕES GERAIS
+================================================================
+*/
+
 html{
     scroll-behavior:smooth;
 }
 
 body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#f5f7fb;
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--gray);
+
+    color:#222;
+
+    overflow-x:hidden;
+
 }
+
+
+
+/*
+================================================================
+CONTAINER PADRÃO
+================================================================
+*/
 
 .container{
+
     width:90%;
+
     max-width:1400px;
+
     margin:auto;
+
 }
 
-/* HEADER */
+
+
+/*
+================================================================
+LINKS
+================================================================
+*/
+
+a{
+
+    text-decoration:none;
+
+    transition:var(--transition);
+
+}
+
+
+
+/*
+================================================================
+LISTAS
+================================================================
+*/
+
+ul{
+    list-style:none;
+}
+
+
+
+/*
+================================================================
+IMAGENS
+================================================================
+*/
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+
+
+/*
+================================================================
+BOTÕES PADRÃO
+================================================================
+*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:var(--radius-large);
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.btn-secondary{
+
+    background:transparent;
+
+    border:2px solid white;
+
+    color:white;
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:var(--dark);
+
+}
+
+
+
+/*
+================================================================
+HEADER
+================================================================
+*/
 
 .header{
+
     position:fixed;
-    width:100%;
+
     top:0;
-    z-index:1000;
-    background:#081321;
+
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    background:rgba(8,19,33,.95);
+
+    backdrop-filter:blur(10px);
+
     padding:20px 0;
+
+    box-shadow:var(--shadow-small);
+
 }
+
+
 
 .header .container{
+
     display:flex;
+
     justify-content:space-between;
+
     align-items:center;
+
 }
+
+
+
+/*
+================================================================
+LOGO
+================================================================
+*/
 
 .logo{
+
     color:white;
+
     font-size:32px;
-    font-weight:700;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
 }
+
+
+
+/*
+================================================================
+MENU
+================================================================
+*/
 
 .menu{
+
     display:flex;
+
     gap:35px;
+
 }
+
+
 
 .menu a{
+
     color:white;
-    text-decoration:none;
-    transition:0.3s;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    position:relative;
+
 }
 
-.menu a:hover{
-    color:#2f81ff;
+
+
+/*
+================================================================
+EFEITO MENU
+================================================================
+*/
+
+.menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:var(--transition);
+
 }
+
+
+
+.menu a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/*
+================================================================
+BOTÃO WHATSAPP
+================================================================
+*/
 
 .btn-whatsapp{
-    background:#25D366;
+
+    background:var(--whatsapp);
+
     color:white;
-    padding:12px 20px;
+
+    padding:12px 22px;
+
     border-radius:30px;
-    text-decoration:none;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow-small);
+
 }
+
+
+
+.btn-whatsapp:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/*
+================================================================
+MENU MOBILE
+================================================================
+*/
 
 .mobile-menu{
+
     display:none;
+
     color:white;
-    font-size:28px;
+
+    font-size:30px;
+
+    cursor:pointer;
+
 }
 
-/* HERO */
+
+
+/*
+================================================================
+HERO SECTION
+================================================================
+*/
 
 .hero{
-    height:100vh;
+
+    min-height:100vh;
+
     background:
-        linear-gradient(rgba(0,0,0,.6),
-        rgba(0,0,0,.6)),
-        url('../images/hero.jpg');
+    linear-gradient(
+        rgba(8,19,33,.85),
+        rgba(8,19,33,.85)
+    ),
+    url('../images/hero.jpg');
 
     background-size:cover;
+
     background-position:center;
 
     display:flex;
-    align-items:center;
+
     justify-content:center;
 
+    align-items:center;
+
     text-align:center;
+
     color:white;
+
+    padding:120px 30px;
+
 }
+
+
 
 .hero-content{
+
     max-width:900px;
+
 }
+
+
+
+/*
+================================================================
+SUBTÍTULO
+================================================================
+*/
 
 .subtitle{
-    color:#2f81ff;
+
+    color:#60a5fa;
+
     font-size:18px;
+
+    letter-spacing:4px;
+
+    font-weight:700;
+
 }
+
+
+
+/*
+================================================================
+TÍTULO HERO
+================================================================
+*/
 
 .hero h1{
+
     margin-top:20px;
-    font-size:60px;
+
+    font-size:68px;
+
+    font-weight:800;
+
+    line-height:1.1;
+
 }
+
+
+
+/*
+================================================================
+DESCRIÇÃO HERO
+================================================================
+*/
 
 .hero p{
+
     margin-top:30px;
-    font-size:20px;
-    line-height:1.7;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    opacity:.9;
+
 }
+
+
+
+/*
+================================================================
+BOTÕES HERO
+================================================================
+*/
 
 .hero-buttons{
-    margin-top:40px;
+
+    margin-top:50px;
+
     display:flex;
+
     justify-content:center;
+
     gap:20px;
+
 }
 
-.btn-primary{
-    background:#2563eb;
-    color:white;
-    padding:16px 30px;
-    border-radius:40px;
-    text-decoration:none;
-}
 
-.btn-secondary{
-    border:2px solid white;
-    color:white;
-    padding:16px 30px;
-    border-radius:40px;
-    text-decoration:none;
-}
 
-/* STATS */
+/*
+================================================================
+ESTATÍSTICAS
+================================================================
+*/
 
 .stats{
-    padding:80px 0;
+
     background:white;
+
+    padding:100px 0;
+
 }
+
+
 
 .stats .container{
+
     display:flex;
+
     justify-content:space-around;
-    text-align:center;
+
+    align-items:center;
+
 }
+
+
+
+.stat{
+
+    text-align:center;
+
+}
+
+
 
 .stat h2{
-    color:#2563eb;
-    font-size:48px;
+
+    color:var(--primary);
+
+    font-size:56px;
+
+    font-weight:800;
+
 }
 
+
+
 .stat p{
+
     margin-top:10px;
-    color:#555;
+
+    color:var(--gray-dark);
+
+    font-size:18px;
+
 }
