@@ -1,0 +1,11 @@
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp{
+    transition:0.3s;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-whatsapp:hover{
+    transform:translateY(-3px);
+}

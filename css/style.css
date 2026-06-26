@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+}
+
+/* HEADER */
+
+.header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:#081321;
+    padding:20px 0;
+}
+
+.header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:700;
+}
+
+.menu{
+    display:flex;
+    gap:35px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#2f81ff;
+}
+
+.btn-whatsapp{
+    background:#25D366;
+    color:white;
+    padding:12px 20px;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+.mobile-menu{
+    display:none;
+    color:white;
+    font-size:28px;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,.6),
+        rgba(0,0,0,.6)),
+        url('../images/hero.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.subtitle{
+    color:#2f81ff;
+    font-size:18px;
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:60px;
+}
+
+.hero p{
+    margin-top:30px;
+    font-size:20px;
+    line-height:1.7;
+}
+
+.hero-buttons{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.btn-primary{
+    background:#2563eb;
+    color:white;
+    padding:16px 30px;
+    border-radius:40px;
+    text-decoration:none;
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+    padding:16px 30px;
+    border-radius:40px;
+    text-decoration:none;
+}
+
+/* STATS */
+
+.stats{
+    padding:80px 0;
+    background:white;
+}
+
+.stats .container{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
+
+.stat h2{
+    color:#2563eb;
+    font-size:48px;
+}
+
+.stat p{
+    margin-top:10px;
+    color:#555;
+}
