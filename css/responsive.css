@@ -1,3 +1,9 @@
+/*
+================================================================
+RESPONSIVIDADE
+================================================================
+*/
+
 @media(max-width:900px){
 
     .menu{
@@ -13,7 +19,7 @@
     }
 
     .hero h1{
-        font-size:40px;
+        font-size:42px;
     }
 
     .hero p{
@@ -21,12 +27,44 @@
     }
 
     .hero-buttons{
+
         flex-direction:column;
+
+        align-items:center;
     }
 
     .stats .container{
+
         flex-direction:column;
-        gap:45px;
+
+        gap:40px;
+    }
+
+    .services h2,
+    .about-home h2,
+    .advantages h2,
+    .contact-home h2,
+    .page h1{
+
+        font-size:32px;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .service-card,
+    .card{
+
+        padding:25px;
     }
 
 }

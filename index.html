@@ -1,6 +1,20 @@
 <!-- =====================================================
-PROJETO: NANDEX INFORMÁTICA
-ARQUIVO: index.html
+PROJETO : NANDEX INFORMÁTICA
+ARQUIVO : index.html
+AUTOR   : ChatGPT + Paulo
+VERSÃO  : 2.0
+DATA    : 01/07/2026
+
+DESCRIÇÃO:
+Página inicial principal do site Nandex Informática.
+Estrutura:
+- Header
+- Hero
+- Estatísticas
+- Serviços
+- Sobre
+- Diferenciais
+- Contato rápido
 ===================================================== -->
 
 <!DOCTYPE html>
@@ -8,75 +22,140 @@ ARQUIVO: index.html
 
 <head>
 
+    <!-- =====================================================
+         META TAGS
+    ====================================================== -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Nandex Informática</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <!-- CSS GLOBAL -->
+    <meta name="description"
+          content="Nandex Informática - Assistência técnica, suporte, redes, manutenção e soluções em tecnologia.">
+
+    <title>Nandex Informática | Soluções em Tecnologia</title>
+
+    <!-- =====================================================
+         CSS
+    ====================================================== -->
     <link rel="stylesheet" href="css/style.css">
+
     <link rel="stylesheet" href="css/responsive.css">
+
     <link rel="stylesheet" href="css/animations.css">
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 
 </head>
 
 <body>
 
 <!-- =====================================================
-HEADER
+     HEADER
 ===================================================== -->
 
 <header class="header">
 
     <div class="container">
 
+        <!-- LOGO -->
         <div class="logo">
+
             NANDEX
+
         </div>
 
-        <!-- MENU PRINCIPAL -->
+        <!-- MENU -->
         <nav class="menu">
 
             <a href="index.html">Home</a>
+
             <a href="pages/sobre.html">Sobre</a>
+
             <a href="pages/servicos.html">Serviços</a>
-            <a href="pages/empresas.html">Empresas</a>
-            <a href="pages/portfolio.html">Portfólio</a>
+
             <a href="pages/contato.html">Contato</a>
 
         </nav>
 
-        <!-- WHATSAPP -->
-        <a class="btn-whatsapp" href="#">
+        <!-- BOTÃO WHATSAPP -->
+        <a href="#"
+           class="btn-whatsapp">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
             WhatsApp
+
         </a>
+
+        <!-- MENU MOBILE -->
+        <div class="mobile-menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
 
     </div>
 
 </header>
 
 <!-- =====================================================
-HERO
+     HERO
 ===================================================== -->
 
 <section class="hero">
 
     <div class="hero-content">
 
-        <span class="subtitle">DESDE 2008</span>
+        <span class="subtitle">
 
-        <h1>Assistência Técnica e Soluções em Tecnologia</h1>
+            DESDE 2008
+
+        </span>
+
+        <h1>
+
+            Assistência Técnica
+            e Soluções em Tecnologia
+
+        </h1>
 
         <p>
-            Suporte completo em informática para empresas e residências.
+
+            Há mais de 16 anos oferecendo
+            suporte especializado em informática,
+            redes, manutenção e soluções corporativas.
+
         </p>
+
+        <div class="hero-buttons">
+
+            <a href="pages/contato.html"
+               class="btn btn-primary">
+
+                Solicitar Orçamento
+
+            </a>
+
+            <a href="#"
+               class="btn btn-secondary">
+
+                Falar no WhatsApp
+
+            </a>
+
+        </div>
 
     </div>
 
 </section>
 
 <!-- =====================================================
-ESTATÍSTICAS
+     ESTATÍSTICAS
 ===================================================== -->
 
 <section class="stats">
@@ -84,31 +163,325 @@ ESTATÍSTICAS
     <div class="container">
 
         <div class="stat">
+
             <h2>16+</h2>
-            <p>Anos</p>
+
+            <p>Anos de mercado</p>
+
         </div>
 
         <div class="stat">
+
             <h2>5000+</h2>
-            <p>Clientes</p>
+
+            <p>Clientes atendidos</p>
+
         </div>
 
         <div class="stat">
+
             <h2>10000+</h2>
-            <p>Equipamentos</p>
+
+            <p>Equipamentos reparados</p>
+
         </div>
 
         <div class="stat">
+
             <h2>98%</h2>
+
             <p>Satisfação</p>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- JS -->
+<!-- =====================================================
+     SERVIÇOS
+===================================================== -->
+
+<section class="services">
+
+    <div class="container">
+
+        <h2>
+
+            Nossos Serviços
+
+        </h2>
+
+        <div class="services-grid">
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-laptop"></i>
+
+                <h3>
+
+                    Assistência Técnica
+
+                </h3>
+
+                <p>
+
+                    Manutenção especializada
+                    em desktops e notebooks.
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-network-wired"></i>
+
+                <h3>
+
+                    Redes
+
+                </h3>
+
+                <p>
+
+                    Configuração de redes,
+                    Wi-Fi e infraestrutura.
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-hard-drive"></i>
+
+                <h3>
+
+                    Backup
+
+                </h3>
+
+                <p>
+
+                    Recuperação e proteção
+                    de dados.
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <h3>
+
+                    Manutenção
+
+                </h3>
+
+                <p>
+
+                    Preventiva e corretiva
+                    para equipamentos.
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-microchip"></i>
+
+                <h3>
+
+                    Upgrade
+
+                </h3>
+
+                <p>
+
+                    SSD, memória RAM
+                    e melhorias.
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="service-card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>
+
+                    Suporte Remoto
+
+                </h3>
+
+                <p>
+
+                    Atendimento rápido
+                    e seguro.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     SOBRE
+===================================================== -->
+
+<section class="about-home">
+
+    <div class="container">
+
+        <h2>
+
+            Sobre a Nandex
+
+        </h2>
+
+        <p>
+
+            A Nandex Informática atua desde 2008,
+            oferecendo soluções completas em
+            tecnologia para empresas e residências.
+
+        </p>
+
+        <p>
+
+            Nosso compromisso é oferecer
+            qualidade, confiança e atendimento
+            personalizado aos nossos clientes.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     DIFERENCIAIS
+===================================================== -->
+
+<section class="advantages">
+
+    <div class="container">
+
+        <h2>
+
+            Nossos Diferenciais
+
+        </h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <h3>✓ Experiência</h3>
+
+                <p>
+                    Mais de 16 anos no mercado.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>✓ Garantia</h3>
+
+                <p>
+                    Serviços realizados com garantia.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>✓ Rapidez</h3>
+
+                <p>
+                    Atendimento ágil e eficiente.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     CONTATO RÁPIDO
+===================================================== -->
+
+<section class="contact-home">
+
+    <div class="container">
+
+        <h2>
+
+            Precisa de suporte?
+
+        </h2>
+
+        <p>
+
+            Entre em contato e solicite um orçamento.
+
+        </p>
+
+        <a href="pages/contato.html"
+           class="btn btn-primary">
+
+            Entrar em Contato
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+
+            © 2026 Nandex Informática.
+            Todos os direitos reservados.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
 <script src="js/main.js"></script>
 
 </body>
+
 </html>
